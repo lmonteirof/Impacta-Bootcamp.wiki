@@ -31,3 +31,9 @@ Para provisionar ambientes de diferentes clientes será utilizado Terraform Work
 terraform workspace list - Utilizado para listar os Workspaces existentes no Terraform <br>
 terraform workspace new “Nome” - Utilizado para criar novos Workspaces <br>
 terraform workspace select “Nome” - Utilizado para selecionar Worspaces <br>
+
+### **Fontes**
+
+https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/workspaces_workspace  <br>
+https://registry.terraform.io/providers/hashicorp/aws/latest/docs <br>
+https://autoatendimento.contmatic.com.br/conteudo/1255#:~:text=Sistema%20Operacional,lentidão%20em%20processamento%20de%20rotinas. <br>
