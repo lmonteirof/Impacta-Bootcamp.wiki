@@ -1,4 +1,4 @@
-### **Objetivo**
+``### **Objetivo**
 
 Ajudar pequenas e médias empresas a migrar seus servidores de aplicação/serviços para nuvem para se adequarem ao novo cenário global do Home Office utilizando recursos automatizados, confiáveis e modernos de IaaC (Infrastructure as a Code) para uma entrega de serviço rápida e confiável.
 
@@ -29,6 +29,6 @@ Adicionar o SecuritGroup ao Terraform
 ### **Terraform Workspace**
 
 Para provisionar ambientes de diferentes clientes será utilizado Terraform Workspace, abaixo estão os comandos para gerenciamento:
-terraform workspace list - Utilizado para listar os Workspaces existentes no Terraform
-terraform workspace new “Nome” - Utilizado para criar novos Workspaces
-terraform workspace select “Nome” - Utilizado para selecionar Worspaces
+terraform workspace list - Utilizado para listar os Workspaces existentes no Terraform </br>
+terraform workspace new “Nome” - Utilizado para criar novos Workspaces </br>
+terraform workspace select “Nome” - Utilizado para selecionar Worspaces </br>
