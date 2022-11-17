@@ -1,4 +1,4 @@
-**Objetivo**
+### **Objetivo**
 
 Ajudar pequenas e médias empresas a migrar seus servidores de aplicação/serviços para nuvem para se adequarem ao novo cenário global do Home Office utilizando recursos automatizados, confiáveis e modernos de IaaC (Infrastructure as a Code) para uma entrega de serviço rápida e confiável.
 
@@ -11,7 +11,7 @@ Firewall virtualizado (VPN)
 
 **Escopo**
 
-	Usar o recurso de Workspace do Terraform para separar os ambientes dos clientes.
+Usar o recurso de Workspace do Terraform para separar os ambientes dos clientes.
 
 Entregar um servidor com Sistema Operacional Windows Server 2022 com 80GB de disco, processador com 4 cores e 12GB de memória RAM, onde será instalada a publicada a aplicação através do serviço do Remote App que será acessado pelos usuários do cliente via VPN.
 	
