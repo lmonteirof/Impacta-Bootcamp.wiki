@@ -29,6 +29,6 @@ Adicionar o SecuritGroup ao Terraform
 ### **Terraform Workspace**
 
 Para provisionar ambientes de diferentes clientes será utilizado Terraform Workspace, abaixo estão os comandos para gerenciamento:
-terraform workspace list - Utilizado para listar os Workspaces existentes no Terraform </br>
-terraform workspace new “Nome” - Utilizado para criar novos Workspaces </br>
-terraform workspace select “Nome” - Utilizado para selecionar Worspaces </br>
+terraform workspace list - Utilizado para listar os Workspaces existentes no Terraform <br>
+terraform workspace new “Nome” - Utilizado para criar novos Workspaces <br>
+terraform workspace select “Nome” - Utilizado para selecionar Worspaces <br>
