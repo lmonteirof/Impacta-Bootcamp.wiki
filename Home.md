@@ -1,4 +1,4 @@
-``### **Objetivo**
+### **Objetivo**
 
 Ajudar pequenas e médias empresas a migrar seus servidores de aplicação/serviços para nuvem para se adequarem ao novo cenário global do Home Office utilizando recursos automatizados, confiáveis e modernos de IaaC (Infrastructure as a Code) para uma entrega de serviço rápida e confiável.
 
